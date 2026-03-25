@@ -8,7 +8,7 @@ This project is an end-to-end Machine Learning system designed to identify fraud
 * **Imbalance Handling:** Imbalanced-Learn (SMOTE)
 * **Model:** Random Forest Classifier
 * **Web App:** Streamlit
-
+* **Data Set:** https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
 ## How to Run
 1. Install dependencies: `pip install -r requirements.txt`
 2. Run the dashboard: `streamlit run app.py`
