@@ -1,0 +1,16 @@
+# Ignore virtual environments
+venv/
+env/
+
+# Ignore Mac system files
+.DS_Store
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore the data folder completely so GitHub never crashes!
+data/
+
+# Ignore saved models (GitHub has file size limits, best not to upload the .pkl)
+models/*.pkl
